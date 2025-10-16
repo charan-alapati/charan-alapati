@@ -12,30 +12,13 @@
 - 💻 Skilled in **Python, FastAPI, TensorFlow, React.js, Node.js, MongoDB, and AWS**
 - 🧩 Exploring the intersection of **AI and Embedded Systems**
 - 🗣️ Languages: English (Fluent), German (A2 Level)
-
----
-
-### 🚀 Featured Projects
-
-#### 🔹 [NINA: The Delivery Bot](https://github.com/yourusername/nina-delivery-bot)
-An autonomous delivery robot leveraging AI-based navigation and obstacle avoidance algorithms for efficient and sustainable last-mile delivery.
-
-#### 🔹 [Stock Price Predictor](https://github.com/yourusername/stock-price-predictor)
-Machine learning model using LSTM networks to predict future stock prices and visualize upward/downward trends.
-
-#### 🔹 [Admin Dashboard (MERN Stack)](https://github.com/yourusername/admin-dashboard)
-An interactive web dashboard with real-time data visualization, authentication, and analytics — deployed on **AWS Amplify**.
-
-#### 🔹 [Fingerprint Core/Delta Detection](https://github.com/yourusername/fingerprint-core-detection)
-Computer vision model trained on the **NIST-DB4** dataset for biometric feature extraction and classification.
-
 ---
 
 ### 🛠️ Tech Stack
 **Languages:** Python, JavaScript, C++  
 **Frameworks:** FastAPI, React, Node.js, Express.js  
-**Tools:** Git, Docker, TensorFlow, OpenCV, AWS, MongoDB  
-**Databases:** MySQL, Firebase, MongoDB  
+**Tools:** Git, Docker, TensorFlow, OpenCV, AWS, MongoDB, Azure 
+**Databases:** MySQL, Firebase, MongoDB, PostgreSQL
 
 ---
 
@@ -46,10 +29,8 @@ Computer vision model trained on the **NIST-DB4** dataset for biometric feature 
 
 ---
 
-### 📫 Connect With Me
-🌐 [Portfolio Website](https://yourwebsite.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/yourprofile)  
-📧 **charan@example.com**
+### 📫 Connect With Me 
+📧 **charan.alapati.06@gmail.com**
 
 ---
 
